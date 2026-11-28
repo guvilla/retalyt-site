@@ -1,0 +1,730 @@
+{
+  "solucao": {
+    "pt-BR": "Solução",
+    "en": "Solution",
+    "es": "Solución",
+    "fr": "Solution",
+    "de": "Lösung"
+  },
+  "o_que_auditamos": {
+    "pt-BR": "O que auditamos",
+    "en": "What we audit",
+    "es": "Qué auditamos",
+    "fr": "Ce que nous auditons",
+    "de": "Was wir prüfen"
+  },
+  "aplicativo": {
+    "pt-BR": "Aplicativo",
+    "en": "Mobile app",
+    "es": "Aplicación",
+    "fr": "Application",
+    "de": "App"
+  },
+  "como_funciona": {
+    "pt-BR": "Como funciona",
+    "en": "How it works",
+    "es": "Cómo funciona",
+    "fr": "Comment ça marche",
+    "de": "So funktioniert es"
+  },
+  "agende_uma_demonstracao": {
+    "pt-BR": "Agende uma demonstração",
+    "en": "Book a demo",
+    "es": "Agenda una demostración",
+    "fr": "Planifiez une démo",
+    "de": "Demo vereinbaren"
+  },
+  "inteligencia_independente_de_trade_marketing": {
+    "pt-BR": "Inteligência independente de trade marketing",
+    "en": "Independent trade marketing intelligence",
+    "es": "Inteligencia independiente de trade marketing",
+    "fr": "Analyse indépendante du trade marketing",
+    "de": "Unabhängige Analysen fürs Trade Marketing"
+  },
+  "sua_operacao_label": {
+    "pt-BR": "Sua operação.",
+    "en": "Your operations.",
+    "es": "Tu operación.",
+    "fr": "Vos opérations.",
+    "de": "Ihr operatives Geschäft."
+  },
+  "seus_dados_suas_decisoes": {
+    "pt-BR": "Seus dados. Suas decisões.",
+    "en": "Your data. Your decisions.",
+    "es": "Tus datos. Tus decisiones.",
+    "fr": "Vos données. Vos décisions.",
+    "de": "Ihre Daten. Ihre Entscheidungen."
+  },
+  "conquiste_a_soberania_sobre_as_informacoes_do": {
+    "pt-BR": "Conquiste a soberania sobre as informações do seu trade marketing. A Retalyt combina tecnologia, inteligência artificial e especialistas para proporcionar uma visão independente, integrada e confiável da execução da sua marca no varejo, fortalecendo sua autonomia na tomada de decisões.",
+    "en": "Take control of your trade marketing data. Retalyt combines technology, AI and specialist expertise to give you an independent, unified and reliable view of how your brand is executed in stores, so you can make informed decisions on your own terms.",
+    "es": "Toma el control de tus datos de trade marketing. Retalyt combina tecnología, inteligencia artificial y especialistas para ofrecerte una visión independiente, integrada y fiable de la ejecución de tu marca en tienda, y darte más autonomía al tomar decisiones.",
+    "fr": "Gardez la maîtrise de vos données de trade marketing. Retalyt associe technologie, intelligence artificielle et expertise métier pour vous offrir une vision indépendante, consolidée et fiable de l’exécution de votre marque en magasin et vous permettre de décider en toute autonomie.",
+    "de": "Behalten Sie die Kontrolle über Ihre Trade-Marketing-Daten. Retalyt verbindet Technologie, künstliche Intelligenz und Fachwissen. So erhalten Sie einen unabhängigen, konsolidierten und verlässlichen Überblick über den Auftritt Ihrer Marke im Handel und können fundierte Entscheidungen eigenständig treffen."
+  },
+  "solicite_uma_demonstracao": {
+    "pt-BR": "Solicite uma demonstração →",
+    "en": "Request a demo →",
+    "es": "Solicita una demostración →",
+    "fr": "Demandez une démo →",
+    "de": "Demo anfragen →"
+  },
+  "retalyt_analytics_visao_executiva": {
+    "pt-BR": "RETALYT ANALYTICS / VISÃO EXECUTIVA",
+    "en": "RETALYT ANALYTICS / EXECUTIVE OVERVIEW",
+    "es": "RETALYT ANALYTICS / VISIÓN EJECUTIVA",
+    "fr": "RETALYT ANALYTICS / VUE DE SYNTHÈSE",
+    "de": "RETALYT ANALYTICS / MANAGEMENTÜBERSICHT"
+  },
+  "qualidade_da_execucao": {
+    "pt-BR": "Qualidade da execução",
+    "en": "Execution quality",
+    "es": "Calidad de la ejecución",
+    "fr": "Qualité d’exécution",
+    "de": "Umsetzungsqualität"
+  },
+  "conformidade": {
+    "pt-BR": "Conformidade",
+    "en": "Compliance",
+    "es": "Cumplimiento",
+    "fr": "Conformité",
+    "de": "Konformität"
+  },
+  "87_4": {
+    "pt-BR": "87,4%",
+    "en": "87.4%",
+    "es": "87,4 %",
+    "fr": "87,4 %",
+    "de": "87,4 %"
+  },
+  "pdvs_auditados": {
+    "pt-BR": "PDVs auditados",
+    "en": "Stores audited",
+    "es": "Tiendas auditadas",
+    "fr": "Magasins audités",
+    "de": "Geprüfte Filialen"
+  },
+  "3_245": {
+    "pt-BR": "3.245",
+    "en": "3,245",
+    "es": "3245",
+    "fr": "3 245",
+    "de": "3.245"
+  },
+  "evidencias": {
+    "pt-BR": "Evidências",
+    "en": "Evidence records",
+    "es": "Registros de evidencia",
+    "fr": "Éléments de preuve",
+    "de": "Nachweise"
+  },
+  "24_580": {
+    "pt-BR": "24.580",
+    "en": "24,580",
+    "es": "24.580",
+    "fr": "24 580",
+    "de": "24.580"
+  },
+  "desvios": {
+    "pt-BR": "Desvios",
+    "en": "Deviations",
+    "es": "Desviaciones",
+    "fr": "Écarts",
+    "de": "Abweichungen"
+  },
+  "3_097": {
+    "pt-BR": "3.097",
+    "en": "3,097",
+    "es": "3097",
+    "fr": "3 097",
+    "de": "3.097"
+  },
+  "conformidade_por_criterio": {
+    "pt-BR": "Conformidade por critério",
+    "en": "Compliance by criterion",
+    "es": "Cumplimiento por criterio",
+    "fr": "Conformité par critère",
+    "de": "Konformität nach Kriterium"
+  },
+  "disponibilidade": {
+    "pt-BR": "Disponibilidade",
+    "en": "Availability",
+    "es": "Disponibilidad",
+    "fr": "Disponibilité",
+    "de": "Verfügbarkeit"
+  },
+  "planograma": {
+    "pt-BR": "Planograma",
+    "en": "Planogram",
+    "es": "Planograma",
+    "fr": "Planogramme",
+    "de": "Planogramm"
+  },
+  "materiais_promocionais": {
+    "pt-BR": "Materiais promocionais",
+    "en": "Promotional materials",
+    "es": "Material promocional",
+    "fr": "Supports promotionnels",
+    "de": "Werbematerialien"
+  },
+  "dados_demonstrativos": {
+    "pt-BR": "Dados demonstrativos",
+    "en": "Sample data",
+    "es": "Datos de ejemplo",
+    "fr": "Données de démonstration",
+    "de": "Beispieldaten"
+  },
+  "integracoes": {
+    "pt-BR": "Integrações",
+    "en": "Integrations",
+    "es": "Integraciones",
+    "fr": "Intégrations",
+    "de": "Integrationen"
+  },
+  "conectada_a_sua_operacao": {
+    "pt-BR": "Conectada à sua operação.",
+    "en": "Connected to your operations.",
+    "es": "Conectada a tu operación.",
+    "fr": "Connectée à vos opérations.",
+    "de": "Mit Ihren Abläufen vernetzt."
+  },
+  "independente_da_sua_execucao": {
+    "pt-BR": "Independente da sua execução.",
+    "en": "Independent of your field execution.",
+    "es": "Independiente de la ejecución en campo.",
+    "fr": "Indépendante de vos équipes terrain.",
+    "de": "Unabhängig von der Umsetzung vor Ort."
+  },
+  "uma_camada_de_auditoria_sobre_as_ferramentas": {
+    "pt-BR": "Uma camada de auditoria sobre as ferramentas que sua equipe já utiliza.",
+    "en": "Independent auditing for the tools your team already uses.",
+    "es": "Una capa de auditoría sobre las herramientas que tu equipo ya utiliza.",
+    "fr": "Auditez vos opérations à partir des outils que vos équipes utilisent déjà.",
+    "de": "Eine unabhängige Prüfung auf Basis der Systeme, die Ihr Team bereits nutzt."
+  },
+  "sistemas_proprios": {
+    "pt-BR": "Sistemas próprios",
+    "en": "In-house systems",
+    "es": "Sistemas propios",
+    "fr": "Systèmes internes",
+    "de": "Eigene Systeme"
+  },
+  "integracoes_sujeitas_a_disponibilidade_tecnica_e_autorizacao": {
+    "pt-BR": "Integrações sujeitas à disponibilidade técnica e autorização de acesso.",
+    "en": "Integrations depend on technical availability and access permissions.",
+    "es": "Las integraciones están sujetas a la viabilidad técnica y a la autorización de acceso.",
+    "fr": "Les intégrations dépendent de la faisabilité technique et des autorisations d’accès.",
+    "de": "Integrationen setzen technische Verfügbarkeit und eine Zugriffsfreigabe voraus."
+  },
+  "o_desafio": {
+    "pt-BR": "O desafio",
+    "en": "The challenge",
+    "es": "El desafío",
+    "fr": "Le défi",
+    "de": "Die Herausforderung"
+  },
+  "executar_nao_e_o_mesmo_que_executar": {
+    "pt-BR": "Executar não é o mesmo que executar bem.",
+    "en": "What does good execution look like?",
+    "es": "¿Cómo sabes si la ejecución cumple tus estándares?",
+    "fr": "Comment savoir si l’exécution est à la hauteur ?",
+    "de": "Woran erkennen Sie gute Umsetzung?"
+  },
+  "milhares_de_visitas_milhares_de_fotos_mas": {
+    "pt-BR": "Milhares de visitas. Milhares de fotos. Mas quanto dessas evidências é efetivamente validado?",
+    "en": "Thousands of store visits. Thousands of photos. How much of that evidence is actually verified?",
+    "es": "Miles de visitas. Miles de fotos. ¿Cuántas de esas evidencias se verifican realmente?",
+    "fr": "Des milliers de visites. Des milliers de photos. Quelle part de ces preuves est réellement vérifiée ?",
+    "de": "Tausende Filialbesuche. Tausende Fotos. Wie viele dieser Nachweise werden tatsächlich geprüft?"
+  },
+  "confianca_nao_suposicoes": {
+    "pt-BR": "Confiança, não suposições.",
+    "en": "Confidence backed by evidence.",
+    "es": "Confianza respaldada por evidencias.",
+    "fr": "Des preuves pour décider en confiance.",
+    "de": "Vertrauen durch überprüfbare Nachweise."
+  },
+  "identifique_desvios_valide_os_padroes_da_sua": {
+    "pt-BR": "Identifique desvios, valide os padrões da sua marca e acompanhe a qualidade de diferentes operações com uma visão independente da agência executora.",
+    "en": "Identify deviations, verify compliance with your brand standards and monitor quality across operations with a view independent of the executing agency.",
+    "es": "Identifica desviaciones, verifica el cumplimiento de los estándares de tu marca y supervisa la calidad de distintas operaciones con una visión independiente de la agencia ejecutora.",
+    "fr": "Repérez les écarts, vérifiez le respect des standards de votre marque et suivez la qualité de vos opérations avec un regard indépendant de l’agence qui les exécute.",
+    "de": "Erkennen Sie Abweichungen, überprüfen Sie Ihre Markenstandards und verfolgen Sie die Qualität verschiedener Einsätze unabhängig von der ausführenden Agentur."
+  },
+  "o_seu_padrao_de_qualidade_em_cada": {
+    "pt-BR": "O seu padrão de qualidade, em cada loja.",
+    "en": "Your quality standards, in every store.",
+    "es": "Tu estándar de calidad, en cada tienda.",
+    "fr": "Vos exigences de qualité, dans chaque magasin.",
+    "de": "Ihre Qualitätsstandards in jeder Filiale."
+  },
+  "planogramas": {
+    "pt-BR": "Planogramas",
+    "en": "Planograms",
+    "es": "Planogramas",
+    "fr": "Planogrammes",
+    "de": "Planogramme"
+  },
+  "conformidade_com_os_padroes_de_exposicao": {
+    "pt-BR": "Conformidade com os padrões de exposição.",
+    "en": "Compliance with merchandising standards.",
+    "es": "Cumplimiento de los estándares de exhibición.",
+    "fr": "Respect des règles d’implantation des produits.",
+    "de": "Einhaltung der Vorgaben zur Warenpräsentation."
+  },
+  "produtos_ausentes_nas_areas_auditadas": {
+    "pt-BR": "Produtos ausentes nas áreas auditadas.",
+    "en": "Products missing from audited areas.",
+    "es": "Productos ausentes en las zonas auditadas.",
+    "fr": "Produits manquants dans les zones contrôlées.",
+    "de": "Fehlende Produkte in den geprüften Bereichen."
+  },
+  "presenca_posicionamento_e_qualidade": {
+    "pt-BR": "Presença, posicionamento e qualidade.",
+    "en": "Presence, placement and condition.",
+    "es": "Presencia, ubicación y estado.",
+    "fr": "Présence, emplacement et état des supports.",
+    "de": "Vorhandensein, Platzierung und Zustand."
+  },
+  "pontos_extras": {
+    "pt-BR": "Pontos extras",
+    "en": "Secondary displays",
+    "es": "Exhibiciones adicionales",
+    "fr": "Implantations secondaires",
+    "de": "Zweitplatzierungen"
+  },
+  "montagem_e_exposicao_adicional": {
+    "pt-BR": "Montagem e exposição adicional.",
+    "en": "Setup and additional product placement.",
+    "es": "Montaje y exhibición adicional de productos.",
+    "fr": "Mise en place et présentation des produits hors rayon principal.",
+    "de": "Aufbau und zusätzliche Warenpräsentation."
+  },
+  "precos_e_campanhas": {
+    "pt-BR": "Preços e campanhas",
+    "en": "Pricing and promotions",
+    "es": "Precios y promociones",
+    "fr": "Prix et promotions",
+    "de": "Preise und Aktionen"
+  },
+  "condicoes_promocionais_visiveis_nas_evidencias": {
+    "pt-BR": "Condições promocionais visíveis nas evidências.",
+    "en": "Promotional terms visible in the evidence.",
+    "es": "Condiciones promocionales visibles en las evidencias.",
+    "fr": "Conditions promotionnelles visibles dans les preuves recueillies.",
+    "de": "In den Nachweisen erkennbare Aktionsbedingungen."
+  },
+  "evidencias_de_execucao": {
+    "pt-BR": "Evidências de execução",
+    "en": "Proof of execution",
+    "es": "Evidencias de ejecución",
+    "fr": "Preuves d’exécution",
+    "de": "Umsetzungsnachweise"
+  },
+  "consistencia_dos_registros_e_atividades_reportadas": {
+    "pt-BR": "Consistência dos registros e atividades reportadas.",
+    "en": "Consistency of records and reported activities.",
+    "es": "Coherencia entre los registros y las actividades reportadas.",
+    "fr": "Cohérence des relevés et des activités déclarées.",
+    "de": "Plausibilität von Aufzeichnungen und gemeldeten Aktivitäten."
+  },
+  "nossa_metodologia": {
+    "pt-BR": "Nossa metodologia",
+    "en": "Our methodology",
+    "es": "Nuestra metodología",
+    "fr": "Notre méthode",
+    "de": "Unsere Methodik"
+  },
+  "ia_para_escalar": {
+    "pt-BR": "IA para escalar.",
+    "en": "AI for scale.",
+    "es": "IA para ampliar la cobertura.",
+    "fr": "L’IA pour traiter de grands volumes.",
+    "de": "KI für große Datenmengen."
+  },
+  "especialistas_para_validar": {
+    "pt-BR": "Especialistas para validar.",
+    "en": "Experts for verification.",
+    "es": "Especialistas para validar.",
+    "fr": "Des experts pour valider.",
+    "de": "Fachleute für die Prüfung."
+  },
+  "combinamos_analise_automatizada_conhecimento_especializado_e_criterios": {
+    "pt-BR": "Combinamos análise automatizada, conhecimento especializado e critérios personalizados para avaliar a execução com rigor.",
+    "en": "We combine automated analysis, specialist expertise and tailored criteria to assess retail execution rigorously.",
+    "es": "Combinamos análisis automatizado, conocimiento especializado y criterios personalizados para evaluar la ejecución con rigor.",
+    "fr": "Nous associons analyse automatisée, expertise métier et critères sur mesure pour évaluer rigoureusement l’exécution en magasin.",
+    "de": "Wir verbinden automatisierte Analysen, Fachwissen und individuelle Kriterien, um die Umsetzung im Handel sorgfältig zu bewerten."
+  },
+  "conheca_a_metodologia": {
+    "pt-BR": "Conheça a metodologia",
+    "en": "Explore our methodology",
+    "es": "Conoce la metodología",
+    "fr": "Découvrez notre méthode",
+    "de": "Methodik kennenlernen"
+  },
+  "fluxo_de_auditoria": {
+    "pt-BR": "Fluxo de auditoria",
+    "en": "Audit workflow",
+    "es": "Flujo de auditoría",
+    "fr": "Processus d’audit",
+    "de": "Prüfablauf"
+  },
+  "01_evidencia_fotografica": {
+    "pt-BR": "01 / Evidência fotográfica",
+    "en": "01 / Photographic evidence",
+    "es": "01 / Evidencia fotográfica",
+    "fr": "01 / Preuves photographiques",
+    "de": "01 / Fotonachweis"
+  },
+  "02_analise_por_inteligencia_artificial": {
+    "pt-BR": "02 / Análise por inteligência artificial",
+    "en": "02 / AI analysis",
+    "es": "02 / Análisis con inteligencia artificial",
+    "fr": "02 / Analyse par intelligence artificielle",
+    "de": "02 / KI-Analyse"
+  },
+  "03_validacao_humana_quando_necessaria": {
+    "pt-BR": "03 / Validação humana quando necessária",
+    "en": "03 / Expert review when needed",
+    "es": "03 / Validación humana cuando sea necesaria",
+    "fr": "03 / Validation humaine si nécessaire",
+    "de": "03 / Bei Bedarf Prüfung durch Fachleute"
+  },
+  "04_resultado_rastreavel": {
+    "pt-BR": "04 / Resultado rastreável",
+    "en": "04 / Traceable results",
+    "es": "04 / Resultados trazables",
+    "fr": "04 / Résultats traçables",
+    "de": "04 / Nachvollziehbare Ergebnisse"
+  },
+  "a_inteligencia_da_sua_execucao_dentro_do": {
+    "pt-BR": "A inteligência da sua execução, dentro do PDV.",
+    "en": "Retail execution insights, right in the store.",
+    "es": "Inteligencia sobre la ejecución, en el punto de venta.",
+    "fr": "Vos résultats d’exécution, accessibles en magasin.",
+    "de": "Analysen zur Umsetzung direkt in der Filiale."
+  },
+  "consulte_os_resultados_disponiveis_em_tempo_real": {
+    "pt-BR": "Consulte os resultados disponíveis em tempo real, confira evidências e identifique oportunidades de correção enquanto ainda está na loja.",
+    "en": "Access available results in real time, check the evidence and see what can be fixed while you are still in the store.",
+    "es": "Consulta los resultados disponibles en tiempo real, revisa las evidencias e identifica qué puedes corregir mientras sigues en la tienda.",
+    "fr": "Consultez les résultats disponibles en temps réel, vérifiez les preuves et repérez les corrections à apporter avant de quitter le magasin.",
+    "de": "Rufen Sie verfügbare Ergebnisse in Echtzeit ab, prüfen Sie die Nachweise und erkennen Sie noch vor Ort, was sich korrigieren lässt."
+  },
+  "menos_tempo_procurando_problemas_mais_tempo_resolvendo": {
+    "pt-BR": "Menos tempo procurando problemas. Mais tempo resolvendo.",
+    "en": "Spend less time finding issues and more time fixing them.",
+    "es": "Dedica menos tiempo a encontrar problemas y más a resolverlos.",
+    "fr": "Moins de temps à chercher les problèmes, plus de temps pour les résoudre.",
+    "de": "Probleme schneller finden und gezielt beheben."
+  },
+  "visao_por_loja_historico_de_qualidade_desvios": {
+    "pt-BR": "Visão por loja, histórico de qualidade, desvios e critérios de auditoria na palma da mão.",
+    "en": "Store-level views, quality trends, deviations and audit criteria at your fingertips.",
+    "es": "Vista por tienda, historial de calidad, desviaciones y criterios de auditoría al alcance de tu mano.",
+    "fr": "Vue par magasin, historique de la qualité, écarts et critères d’audit à portée de main.",
+    "de": "Filialübersicht, Qualitätsverlauf, Abweichungen und Prüfkriterien immer griffbereit."
+  },
+  "pdv_042_visao_da_loja": {
+    "pt-BR": "PDV 042 • Visão da loja",
+    "en": "Store 042 · Store overview",
+    "es": "Tienda 042 · Vista de la tienda",
+    "fr": "Magasin 042 · Vue d’ensemble",
+    "de": "Filiale 042 · Filialübersicht"
+  },
+  "78": {
+    "pt-BR": "78%",
+    "en": "78%",
+    "es": "78 %",
+    "fr": "78 %",
+    "de": "78 %"
+  },
+  "conformidade_da_execucao": {
+    "pt-BR": "Conformidade da execução",
+    "en": "Execution compliance",
+    "es": "Cumplimiento de la ejecución",
+    "fr": "Conformité de l’exécution",
+    "de": "Einhaltung der Vorgaben"
+  },
+  "disponibilidade_label": {
+    "pt-BR": "Disponibilidade",
+    "en": "Availability",
+    "es": "Disponibilidad",
+    "fr": "Disponibilité",
+    "de": "Verfügbarkeit"
+  },
+  "conforme": {
+    "pt-BR": "Conforme",
+    "en": "Compliant",
+    "es": "Conforme",
+    "fr": "Conforme",
+    "de": "Konform"
+  },
+  "planograma_label": {
+    "pt-BR": "Planograma",
+    "en": "Planogram",
+    "es": "Planograma",
+    "fr": "Planogramme",
+    "de": "Planogramm"
+  },
+  "revisar": {
+    "pt-BR": "Revisar",
+    "en": "Review",
+    "es": "Revisar",
+    "fr": "À vérifier",
+    "de": "Prüfen"
+  },
+  "materiais_label": {
+    "pt-BR": "Materiais",
+    "en": "Materials",
+    "es": "Materiales",
+    "fr": "Supports",
+    "de": "Werbematerialien"
+  },
+  "pontos_extras_label": {
+    "pt-BR": "Pontos extras",
+    "en": "Secondary displays",
+    "es": "Exhibiciones adicionales",
+    "fr": "Implantations secondaires",
+    "de": "Zweitplatzierungen"
+  },
+  "interface_demonstrativa": {
+    "pt-BR": "Interface demonstrativa",
+    "en": "Demo interface",
+    "es": "Interfaz de demostración",
+    "fr": "Interface de démonstration",
+    "de": "Demoansicht"
+  },
+  "da_evidencia_a_melhoria_continua": {
+    "pt-BR": "Da evidência à melhoria contínua.",
+    "en": "From evidence to continuous improvement.",
+    "es": "De la evidencia a la mejora continua.",
+    "fr": "Des preuves à l’amélioration continue.",
+    "de": "Vom Nachweis zur kontinuierlichen Verbesserung."
+  },
+  "integracao": {
+    "pt-BR": "Integração",
+    "en": "Integration",
+    "es": "Integración",
+    "fr": "Intégration",
+    "de": "Integration"
+  },
+  "recebemos_os_dados_da_sua_operacao": {
+    "pt-BR": "Recebemos os dados da sua operação.",
+    "en": "We collect data from your operations.",
+    "es": "Recibimos los datos de tu operación.",
+    "fr": "Nous recueillons vos données opérationnelles.",
+    "de": "Wir übernehmen die Daten aus Ihren Abläufen."
+  },
+  "personalizacao": {
+    "pt-BR": "Personalização",
+    "en": "Customization",
+    "es": "Personalización",
+    "fr": "Personnalisation",
+    "de": "Anpassung"
+  },
+  "definimos_seus_criterios_de_qualidade": {
+    "pt-BR": "Definimos seus critérios de qualidade.",
+    "en": "We define your quality criteria.",
+    "es": "Definimos tus criterios de calidad.",
+    "fr": "Nous définissons vos critères de qualité.",
+    "de": "Wir definieren Ihre Qualitätskriterien."
+  },
+  "auditoria": {
+    "pt-BR": "Auditoria",
+    "en": "Audit",
+    "es": "Auditoría",
+    "fr": "Audit",
+    "de": "Prüfung"
+  },
+  "analisamos_as_evidencias_com_ia_e_pessoas": {
+    "pt-BR": "Analisamos as evidências com IA e pessoas.",
+    "en": "We assess evidence using AI and human expertise.",
+    "es": "Analizamos las evidencias con IA y especialistas.",
+    "fr": "Nous analysons les preuves avec l’appui de l’IA et de spécialistes.",
+    "de": "Wir prüfen die Nachweise mithilfe von KI und Fachleuten."
+  },
+  "visibilidade": {
+    "pt-BR": "Visibilidade",
+    "en": "Visibility",
+    "es": "Visibilidad",
+    "fr": "Visibilité",
+    "de": "Überblick"
+  },
+  "consolidamos_os_resultados_em_dashboards": {
+    "pt-BR": "Consolidamos os resultados em dashboards.",
+    "en": "We consolidate results in dashboards.",
+    "es": "Consolidamos los resultados en paneles de control.",
+    "fr": "Nous consolidons les résultats dans des tableaux de bord.",
+    "de": "Wir führen die Ergebnisse in Dashboards zusammen."
+  },
+  "conferencia_em_campo": {
+    "pt-BR": "Conferência em campo",
+    "en": "In-store checks",
+    "es": "Verificación en tienda",
+    "fr": "Vérification en magasin",
+    "de": "Kontrolle vor Ort"
+  },
+  "levamos_a_inteligencia_ao_pdv": {
+    "pt-BR": "Levamos a inteligência ao PDV.",
+    "en": "We bring actionable insights into the store.",
+    "es": "Llevamos la información al punto de venta para facilitar las correcciones.",
+    "fr": "Nous rendons les données exploitables directement en magasin.",
+    "de": "Wir stellen die Erkenntnisse direkt in der Filiale bereit."
+  },
+  "melhoria_continua": {
+    "pt-BR": "Melhoria contínua",
+    "en": "Continuous improvement",
+    "es": "Mejora continua",
+    "fr": "Amélioration continue",
+    "de": "Kontinuierliche Verbesserung"
+  },
+  "acompanhamos_a_evolucao_dos_desvios": {
+    "pt-BR": "Acompanhamos a evolução dos desvios.",
+    "en": "We track how deviations change over time.",
+    "es": "Seguimos la evolución de las desviaciones.",
+    "fr": "Nous suivons l’évolution des écarts dans le temps.",
+    "de": "Wir verfolgen, wie sich Abweichungen im Zeitverlauf entwickeln."
+  },
+  "vamos_conversar": {
+    "pt-BR": "Vamos conversar",
+    "en": "Let’s talk",
+    "es": "Hablemos",
+    "fr": "Parlons-en",
+    "de": "Sprechen wir darüber"
+  },
+  "nao_apenas_acompanhe_sua_execucao_comprove_sua": {
+    "pt-BR": "Não apenas acompanhe sua execução. Comprove sua qualidade.",
+    "en": "Measure your execution. Prove its quality.",
+    "es": "Mide la ejecución. Demuestra su calidad.",
+    "fr": "Mesurez votre exécution. Démontrez sa qualité.",
+    "de": "Messen Sie Ihre Umsetzung. Belegen Sie ihre Qualität."
+  },
+  "descubra_como_a_retalyt_pode_ajudar_sua": {
+    "pt-BR": "Descubra como a Retalyt pode ajudar sua indústria a transformar evidências em confiança.",
+    "en": "Find out how Retalyt can help your brand turn in-store evidence into results you can trust.",
+    "es": "Descubre cómo Retalyt puede ayudar a tu marca a convertir las evidencias de tienda en resultados fiables.",
+    "fr": "Découvrez comment Retalyt aide votre marque à transformer les preuves recueillies en magasin en résultats fiables.",
+    "de": "Erfahren Sie, wie Retalyt Ihrer Marke hilft, aus Nachweisen vor Ort verlässliche Ergebnisse zu gewinnen."
+  },
+  "nome": {
+    "pt-BR": "Nome",
+    "en": "Name",
+    "es": "Nombre",
+    "fr": "Nom",
+    "de": "Name"
+  },
+  "empresa": {
+    "pt-BR": "Empresa",
+    "en": "Company",
+    "es": "Empresa",
+    "fr": "Entreprise",
+    "de": "Unternehmen"
+  },
+  "cargo": {
+    "pt-BR": "Cargo",
+    "en": "Job title",
+    "es": "Cargo",
+    "fr": "Fonction",
+    "de": "Position"
+  },
+  "e_mail_corporativo": {
+    "pt-BR": "E-mail corporativo",
+    "en": "Work email",
+    "es": "Correo corporativo",
+    "fr": "E-mail professionnel",
+    "de": "Geschäftliche E-Mail"
+  },
+  "telefone": {
+    "pt-BR": "Telefone",
+    "en": "Phone",
+    "es": "Teléfono",
+    "fr": "Téléphone",
+    "de": "Telefon"
+  },
+  "plataforma_de_trade_marketing": {
+    "pt-BR": "Plataforma de trade marketing",
+    "en": "Trade marketing platform",
+    "es": "Plataforma de trade marketing",
+    "fr": "Plateforme de trade marketing",
+    "de": "Trade-Marketing-Tool"
+  },
+  "outra": {
+    "pt-BR": "Outra",
+    "en": "Other",
+    "es": "Otra",
+    "fr": "Autre",
+    "de": "Andere"
+  },
+  "quero_conhecer_a_retalyt": {
+    "pt-BR": "Quero conhecer a Retalyt",
+    "en": "I’d like to learn about Retalyt",
+    "es": "Quiero conocer Retalyt",
+    "fr": "Je souhaite découvrir Retalyt",
+    "de": "Retalyt kennenlernen"
+  },
+  "retail_execution_intelligence": {
+    "pt-BR": "Retail Execution Intelligence",
+    "en": "Retail Execution Intelligence",
+    "es": "Inteligencia de ejecución en el punto de venta",
+    "fr": "Analyse de l’exécution en magasin",
+    "de": "Analysen zur Umsetzung im Handel"
+  },
+  "meta_title": {
+    "pt-BR": "Inteligência independente de trade marketing",
+    "en": "Independent trade marketing intelligence",
+    "es": "Inteligencia independiente de trade marketing",
+    "fr": "Analyse indépendante du trade marketing",
+    "de": "Unabhängige Analysen fürs Trade Marketing"
+  },
+  "meta_description": {
+    "pt-BR": "A Retalyt integra dados e audita evidências para que sua indústria acompanhe a qualidade da execução no varejo com uma visão independente.",
+    "en": "Retalyt integrates data and audits evidence to give brands an independent view of retail execution quality.",
+    "es": "Retalyt integra datos y audita evidencias para que tu marca tenga una visión independiente de la calidad de la ejecución en tienda.",
+    "fr": "Retalyt intègre vos données et audite les preuves pour offrir aux marques une vision indépendante de la qualité d’exécution en magasin.",
+    "de": "Retalyt integriert Daten und prüft Nachweise, damit Marken die Qualität ihrer Umsetzung im Handel unabhängig beurteilen können."
+  },
+  "language_label": {
+    "pt-BR": "Idioma",
+    "en": "Language",
+    "es": "Idioma",
+    "fr": "Langue",
+    "de": "Sprache"
+  },
+  "navigation_label": {
+    "pt-BR": "Navegação principal",
+    "en": "Main navigation",
+    "es": "Navegación principal",
+    "fr": "Navigation principale",
+    "de": "Hauptnavigation"
+  },
+  "required_message": {
+    "pt-BR": "Preencha este campo.",
+    "en": "Please fill in this field.",
+    "es": "Completa este campo.",
+    "fr": "Veuillez renseigner ce champ.",
+    "de": "Bitte füllen Sie dieses Feld aus."
+  },
+  "email_message": {
+    "pt-BR": "Digite um endereço de e-mail válido.",
+    "en": "Enter a valid email address.",
+    "es": "Introduce una dirección de correo válida.",
+    "fr": "Saisissez une adresse e-mail valide.",
+    "de": "Geben Sie eine gültige E-Mail-Adresse ein."
+  },
+  "form_success": {
+    "pt-BR": "Formulário validado. Nesta demonstração, os dados não são enviados.",
+    "en": "Form validated. This demo does not send your data.",
+    "es": "Formulario validado. Esta demostración no envía tus datos.",
+    "fr": "Formulaire validé. Cette démonstration n’envoie pas vos données.",
+    "de": "Formular erfolgreich geprüft. In dieser Demo werden keine Daten übermittelt."
+  },
+  "form_requires_js": {
+    "pt-BR": "Ative o JavaScript para testar o formulário.",
+    "en": "Enable JavaScript to try the form.",
+    "es": "Activa JavaScript para probar el formulario.",
+    "fr": "Activez JavaScript pour essayer le formulaire.",
+    "de": "Aktivieren Sie JavaScript, um das Formular zu testen."
+  }
+}
