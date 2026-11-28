@@ -726,5 +726,12 @@
     "es": "Activa JavaScript para probar el formulario.",
     "fr": "Activez JavaScript pour essayer le formulaire.",
     "de": "Aktivieren Sie JavaScript, um das Formular zu testen."
+  },
+  "agende_curto": {
+    "pt-BR": "Agendar demo",
+    "en": "Book a demo",
+    "es": "Agendar demo",
+    "fr": "Réserver une démo",
+    "de": "Demo vereinbaren"
   }
 }
