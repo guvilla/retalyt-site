@@ -63,11 +63,11 @@
     "de": "Behalten Sie die Kontrolle über Ihre Trade-Marketing-Daten. Retalyt verbindet Technologie, künstliche Intelligenz und Fachwissen. So erhalten Sie einen unabhängigen, konsolidierten und verlässlichen Überblick über den Auftritt Ihrer Marke im Handel und können fundierte Entscheidungen eigenständig treffen."
   },
   "solicite_uma_demonstracao": {
-    "pt-BR": "Solicite uma demonstração →",
-    "en": "Request a demo →",
-    "es": "Solicita una demostración →",
-    "fr": "Demandez une démo →",
-    "de": "Demo anfragen →"
+    "pt-BR": "Solicite uma demonstração",
+    "en": "Request a demo",
+    "es": "Solicita una demostración",
+    "fr": "Demandez une démo",
+    "de": "Demo anfragen"
   },
   "retalyt_analytics_visao_executiva": {
     "pt-BR": "RETALYT ANALYTICS / VISÃO EXECUTIVA",
@@ -371,32 +371,32 @@
     "de": "Prüfablauf"
   },
   "01_evidencia_fotografica": {
-    "pt-BR": "01 / Evidência fotográfica",
-    "en": "01 / Photographic evidence",
-    "es": "01 / Evidencia fotográfica",
-    "fr": "01 / Preuves photographiques",
-    "de": "01 / Fotonachweis"
+    "pt-BR": "Evidência fotográfica",
+    "en": "Photographic evidence",
+    "es": "Evidencia fotográfica",
+    "fr": "Preuves photographiques",
+    "de": "Fotonachweis"
   },
   "02_analise_por_inteligencia_artificial": {
-    "pt-BR": "02 / Análise por inteligência artificial",
-    "en": "02 / AI analysis",
-    "es": "02 / Análisis con inteligencia artificial",
-    "fr": "02 / Analyse par intelligence artificielle",
-    "de": "02 / KI-Analyse"
+    "pt-BR": "Análise por inteligência artificial",
+    "en": "AI analysis",
+    "es": "Análisis con inteligencia artificial",
+    "fr": "Analyse par intelligence artificielle",
+    "de": "KI-Analyse"
   },
   "03_validacao_humana_quando_necessaria": {
-    "pt-BR": "03 / Validação humana quando necessária",
-    "en": "03 / Expert review when needed",
-    "es": "03 / Validación humana cuando sea necesaria",
-    "fr": "03 / Validation humaine si nécessaire",
-    "de": "03 / Bei Bedarf Prüfung durch Fachleute"
+    "pt-BR": "Validação humana quando necessária",
+    "en": "Expert review when needed",
+    "es": "Validación humana cuando sea necesaria",
+    "fr": "Validation humaine si nécessaire",
+    "de": "Bei Bedarf Prüfung durch Fachleute"
   },
   "04_resultado_rastreavel": {
-    "pt-BR": "04 / Resultado rastreável",
-    "en": "04 / Traceable results",
-    "es": "04 / Resultados trazables",
-    "fr": "04 / Résultats traçables",
-    "de": "04 / Nachvollziehbare Ergebnisse"
+    "pt-BR": "Resultado rastreável",
+    "en": "Traceable results",
+    "es": "Resultados trazables",
+    "fr": "Résultats traçables",
+    "de": "Nachvollziehbare Ergebnisse"
   },
   "a_inteligencia_da_sua_execucao_dentro_do": {
     "pt-BR": "A inteligência da sua execução, dentro do PDV.",
