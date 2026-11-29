@@ -210,11 +210,11 @@
     "de": "Eine unabhängige Analyseschicht über Ihren bestehenden Tools, ohne die Umsetzung vor Ort zu ersetzen."
   },
   "sistemas_proprios": {
-    "pt-BR": "Sistemas próprios",
-    "en": "In-house systems",
-    "es": "Sistemas propios",
-    "fr": "Systèmes internes",
-    "de": "Eigene Systeme"
+    "pt-BR": "Sistemas de execução em campo",
+    "en": "Field execution systems",
+    "es": "Sistemas de ejecución en campo",
+    "fr": "Outils d’exécution terrain",
+    "de": "Systeme für die Umsetzung vor Ort"
   },
   "integracoes_sujeitas_a_disponibilidade_tecnica_e_autorizacao": {
     "pt-BR": "Integrações sujeitas à disponibilidade técnica e autorização de acesso.",
