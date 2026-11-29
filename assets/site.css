@@ -291,7 +291,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .phone-top img { width: 82px; height: auto; margin-bottom: 18px; }
 .phone-store { font-size: 13px; color: var(--text-soft); }
-.phone-score { display: flex; align-items: baseline; gap: 10px; margin: 6px 0 10px; font-size: 13px; color: var(--text-soft); }
+.phone-score { display: flex; align-items: center; gap: 10px; margin: 6px 0 10px; font-size: 13px; color: var(--text-soft); }
 .score { font: 750 3rem/1 var(--display); color: var(--ink); letter-spacing: -0.03em; white-space: nowrap; }
 .meter { height: 8px; border-radius: 99px; background: var(--mist); overflow: hidden; margin-bottom: 14px; }
 .meter i { display: block; height: 100%; background: var(--teal); border-radius: 99px; }
