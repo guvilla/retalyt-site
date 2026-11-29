@@ -938,18 +938,18 @@
     "de": "Kunde"
   },
   "industry_desc": {
-    "pt-BR": "Visão consolidada de todas as suas operações de trade marketing.",
-    "en": "A unified view of all your trade marketing operations.",
-    "es": "Una visión consolidada de todas tus operaciones de trade marketing.",
-    "fr": "Une vision consolidée de toutes vos opérations de trade marketing.",
-    "de": "Ein konsolidierter Überblick über alle Trade-Marketing-Aktivitäten."
+    "pt-BR": "Inteligência independente de trade marketing.",
+    "en": "Independent trade marketing intelligence.",
+    "es": "Inteligencia independiente de trade marketing.",
+    "fr": "Analyse indépendante du trade marketing.",
+    "de": "Unabhängige Analysen fürs Trade Marketing."
   },
   "agency_desc": {
-    "pt-BR": "Visão consolidada da qualidade e da performance das operações de seus clientes.",
-    "en": "A unified view of execution quality and performance across your clients.",
-    "es": "Una visión consolidada de la calidad y el rendimiento de las operaciones de tus clientes.",
-    "fr": "Une vision consolidée de la qualité et de la performance des opérations de vos clients.",
-    "de": "Ein konsolidierter Überblick über Qualität und Leistung der Kundenprojekte."
+    "pt-BR": "Business Intelligence as a Service (BIaaS). A agência mantém o relacionamento e a entrega ao cliente.",
+    "en": "Business Intelligence as a Service (BIaaS). The agency retains the client relationship and delivers the results.",
+    "es": "Business Intelligence as a Service (BIaaS). La agencia mantiene la relación y la entrega al cliente.",
+    "fr": "Business Intelligence as a Service (BIaaS). L’agence conserve la relation client et assure la livraison des résultats.",
+    "de": "Business Intelligence as a Service (BIaaS). Die Agentur betreut ihre Kunden und liefert die Ergebnisse."
   },
   "layer_title": {
     "pt-BR": "Uma plataforma. Diferentes estruturas de operação.",
@@ -959,10 +959,38 @@
     "de": "Eine Plattform. Unterschiedliche Betriebsmodelle."
   },
   "layer_desc": {
-    "pt-BR": "Inteligência independente para indústrias que gerenciam múltiplas agências e agências que atendem diferentes clientes.",
-    "en": "Independent intelligence for manufacturers managing multiple agencies and agencies serving multiple clients.",
-    "es": "Inteligencia independiente para fabricantes con varias agencias y agencias con distintos clientes.",
-    "fr": "Analyse indépendante pour les industriels travaillant avec plusieurs agences et les agences accompagnant plusieurs clients.",
-    "de": "Unabhängige Analysen für Hersteller mit mehreren Agenturen und Agenturen mit mehreren Kunden."
+    "pt-BR": "Inteligência independente para indústrias e terceirização especializada de BI para agências de trade marketing.",
+    "en": "Independent intelligence for manufacturers and specialist BI outsourcing for trade marketing agencies.",
+    "es": "Inteligencia independiente para fabricantes y externalización especializada de BI para agencias de trade marketing.",
+    "fr": "Analyse indépendante pour les industriels et externalisation spécialisée de la BI pour les agences de trade marketing.",
+    "de": "Unabhängige Analysen für Hersteller und spezialisiertes BI-Outsourcing für Trade-Marketing-Agenturen."
+  },
+  "bi1": {
+    "pt-BR": "Terceirização de BI",
+    "en": "BI outsourcing",
+    "es": "Externalización de BI",
+    "fr": "Externalisation de la BI",
+    "de": "BI-Outsourcing"
+  },
+  "bi2": {
+    "pt-BR": "Integração e tratamento de dados",
+    "en": "Data integration and processing",
+    "es": "Integración y tratamiento de datos",
+    "fr": "Intégration et traitement des données",
+    "de": "Datenintegration und -verarbeitung"
+  },
+  "bi3": {
+    "pt-BR": "Dashboards",
+    "en": "Dashboards",
+    "es": "Paneles de control",
+    "fr": "Tableaux de bord",
+    "de": "Dashboards"
+  },
+  "bi4": {
+    "pt-BR": "Análises e insights",
+    "en": "Analytics and insights",
+    "es": "Análisis e insights",
+    "fr": "Analyses et recommandations",
+    "de": "Analysen und Erkenntnisse"
   }
 }
