@@ -426,3 +426,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* Recolor the existing transparent wordmark, preserving its alpha and shape. */
 .brand img,.footer-row img,.phone-top img{filter:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22brand%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220.574899%200%200%200%200.330984%200.663968%200%200%200%200.077209%20-0.919028%200%200%200%200.922950%200%200%200%201%200%22%2F%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#brand")}
+
+/* Purple hero */
+.hero{position:relative;isolation:isolate;background:linear-gradient(125deg,#420CBC,#5919E4);color:#FEFEFF}
+.hero::before{content:"";position:absolute;inset:-35%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 75% 30%,#8466F299,transparent 45%);animation:hero-ambient 16s ease-in-out infinite alternate}
+@keyframes hero-ambient{from{transform:translate(-8%,-4%)}to{transform:translate(9%,7%)}}
+.hero h1,.hero h1 span:last-child{color:#FEFEFF}.hero .kicker{color:#E7BD01}.hero .lede{color:#F0EAFF}.hero-copy .btn{background:#E7BD01;border-color:#E7BD01;color:#0D0D0D}.hero-copy .btn:hover{background:#F2D45B;border-color:#F2D45B}.hero .readout{color:#0D0D0D}.hero .readout h2{color:#0D0D0D}@media(prefers-reduced-motion:reduce){.hero::before{animation:none}}
