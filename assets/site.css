@@ -423,3 +423,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .mark-warn .tag{background:#A83C00}
 .readout-grid div:first-child dd{color:#4C934C}
 .readout-grid div:last-child dd{color:#FF5C00}
+
+/* Recolor the existing transparent wordmark, preserving its alpha and shape. */
+.brand img,.footer-row img,.phone-top img{filter:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cfilter%20id%3D%22brand%22%20color-interpolation-filters%3D%22sRGB%22%3E%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220.574899%200%200%200%200.330984%200.663968%200%200%200%200.077209%20-0.919028%200%200%200%200.922950%200%200%200%201%200%22%2F%3E%3C%2Ffilter%3E%3C%2Fsvg%3E#brand")}
