@@ -48,3 +48,6 @@ contactForm.addEventListener('submit', (event) => {
   event.preventDefault();
   message.textContent = contactForm.dataset.success;
 });
+
+const modelSwitch = document.querySelector('.model-switch');
+if(modelSwitch){const models=document.querySelector('.layer-models');const buttons=[...modelSwitch.querySelectorAll('button')];const panels=[...models.querySelectorAll('.layer-panel')];function selectModel(model){buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.modelSelect===model)));panels.forEach(p=>p.classList.toggle('is-active',p.dataset.model===model));}buttons.forEach(b=>b.addEventListener('click',()=>selectModel(b.dataset.modelSelect)));selectModel('industry');models.classList.add('is-interactive');modelSwitch.hidden=false;}

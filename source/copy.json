@@ -908,5 +908,61 @@
     "es": "Tratamos información personal y comercial de forma responsable, respetando la legislación aplicable y las finalidades acordadas.",
     "fr": "Nous traitons les données personnelles et commerciales de manière responsable, conformément à la législation applicable et aux finalités convenues.",
     "de": "Wir behandeln personenbezogene und geschäftliche Informationen verantwortungsvoll gemäß geltendem Recht und vereinbarten Zwecken."
+  },
+  "for_industry": {
+    "pt-BR": "Para indústrias",
+    "en": "For manufacturers",
+    "es": "Para fabricantes",
+    "fr": "Pour les industriels",
+    "de": "Für Hersteller"
+  },
+  "for_agency": {
+    "pt-BR": "Para agências",
+    "en": "For agencies",
+    "es": "Para agencias",
+    "fr": "Pour les agences",
+    "de": "Für Agenturen"
+  },
+  "agency_one": {
+    "pt-BR": "Agência",
+    "en": "Agency",
+    "es": "Agencia",
+    "fr": "Agence",
+    "de": "Agentur"
+  },
+  "client_one": {
+    "pt-BR": "Cliente",
+    "en": "Client",
+    "es": "Cliente",
+    "fr": "Client",
+    "de": "Kunde"
+  },
+  "industry_desc": {
+    "pt-BR": "Visão consolidada de todas as suas operações de trade marketing.",
+    "en": "A unified view of all your trade marketing operations.",
+    "es": "Una visión consolidada de todas tus operaciones de trade marketing.",
+    "fr": "Une vision consolidée de toutes vos opérations de trade marketing.",
+    "de": "Ein konsolidierter Überblick über alle Trade-Marketing-Aktivitäten."
+  },
+  "agency_desc": {
+    "pt-BR": "Visão consolidada da qualidade e da performance das operações de seus clientes.",
+    "en": "A unified view of execution quality and performance across your clients.",
+    "es": "Una visión consolidada de la calidad y el rendimiento de las operaciones de tus clientes.",
+    "fr": "Une vision consolidée de la qualité et de la performance des opérations de vos clients.",
+    "de": "Ein konsolidierter Überblick über Qualität und Leistung der Kundenprojekte."
+  },
+  "layer_title": {
+    "pt-BR": "Uma plataforma. Diferentes estruturas de operação.",
+    "en": "One platform. Different operating models.",
+    "es": "Una plataforma. Diferentes modelos operativos.",
+    "fr": "Une plateforme. Différents modèles opérationnels.",
+    "de": "Eine Plattform. Unterschiedliche Betriebsmodelle."
+  },
+  "layer_desc": {
+    "pt-BR": "Inteligência independente para indústrias que gerenciam múltiplas agências e agências que atendem diferentes clientes.",
+    "en": "Independent intelligence for manufacturers managing multiple agencies and agencies serving multiple clients.",
+    "es": "Inteligencia independiente para fabricantes con varias agencias y agencias con distintos clientes.",
+    "fr": "Analyse indépendante pour les industriels travaillant avec plusieurs agences et les agences accompagnant plusieurs clients.",
+    "de": "Unabhängige Analysen für Hersteller mit mehreren Agenturen und Agenturen mit mehreren Kunden."
   }
 }
