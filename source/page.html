@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Retalyt | {{meta_title}}</title>
   <meta name="description" content="{{meta_description}}">
-  <meta name="theme-color" content="#0F3238">
+  <meta name="theme-color" content="#25076B">
   <link rel="canonical" href="{{canonical}}">
   {{alternates}}
   <meta property="og:type" content="website">
@@ -18,14 +18,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="/assets/site.css?v=20261129-r13">
+  <link rel="stylesheet" href="/assets/site.css?v=20261129-r20">
   <script src="/assets/site.js?v=20261129-r3" defer></script>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=2">
 </head>
 <body>
 <header class="site-header">
   <nav class="nav" aria-label="{{navigation_label}}">
     <a class="brand" href="#top"><img src="/logo.png?v=20261128-3" alt="Retalyt" width="400" height="150"></a>
-    <div class="nav-links"><a href="#solucao">{{solucao}}</a><a href="#auditoria">{{o_que_auditamos}}</a><a href="#mobile">{{aplicativo}}</a><a href="#processo">{{como_funciona}}</a></div>
+    <div class="nav-links"><a href="#solucao">{{solucao}}</a><a href="#auditoria">{{o_que_auditamos}}</a><a href="#pilot">{{pilot}}</a><a href="#processo">{{como_funciona}}</a></div>
     <div class="nav-actions">{{language_picker}}<a class="btn btn-small" href="#contato"><span class="label-long">{{agende_uma_demonstracao}}</span><span class="label-short">{{agende_curto}}</span></a></div>
   </nav>
 </header>
@@ -39,35 +40,11 @@
       <p class="lede">{{conquiste_a_soberania_sobre_as_informacoes_do}}</p>
       <a class="btn" href="#contato">{{solicite_uma_demonstracao}}</a>
     </div>
-    <figure class="audit">
-      <div class="audit-photo">
-        <img class="shelf-art" src="/assets/retail-audit-{{html_lang}}.webp" alt="{{audit_image_alt}}" width="{{audit_image_width}}" height="{{audit_image_height}}" fetchpriority="high" decoding="async">
-      </div>
-      <figcaption class="readout">
-        <div class="readout-head"><h2 class="readout-title">{{qualidade_da_execucao}}</h2><p class="footnote"><span class="asterisk" aria-hidden="true">*</span>{{dados_demonstrativos}}</p></div>
-        <dl class="readout-grid">
-          <div><dt>{{conformidade}}</dt><dd>{{87_4}}</dd></div>
-          <div><dt>{{pdvs_auditados}}</dt><dd>{{3_245}}</dd></div>
-          <div><dt>{{evidencias}}</dt><dd>{{24_580}}</dd></div>
-          <div><dt>{{desvios}}</dt><dd>{{3_097}}</dd></div>
-        </dl>
-      </figcaption>
-    </figure>
+    <div class="executive-dashboard hero-dashboard"><p class="footnote">{{dados_demonstrativos}}</p><h2>{{p3}}</h2><div class="executive-kpis"><div><span>{{conformidade}}</span><strong style="color:#4C934C">{{87_4}}</strong></div><div><span>{{pdvs_auditados}}</span><strong style="color:#0D0D0D">{{3_245}}</strong></div></div><div class="executive-metric"><span>{{disponibilidade}}</span><b style="color:#4C934C">96%</b><div class="executive-track"><i style="width:96%;background:#4C934C"></i></div></div><div class="executive-metric"><span>{{materiais_promocionais}}</span><b style="color:#4C934C">91%</b><div class="executive-track"><i style="width:91%;background:#4C934C"></i></div></div><div class="executive-metric"><span>{{planograma}}</span><b style="color:#FF5C00">72%</b><div class="executive-track"><i style="width:72%;background:#FF5C00"></i></div></div></div>
   </div>
 </section>
 
-<section class="band integrations">
-  <div class="wrap integrations-grid">
-    <div>
-      <h2>{{conectada_a_sua_operacao}} {{independente_da_sua_execucao}}</h2>
-      <p>{{uma_camada_de_auditoria_sobre_as_ferramentas}}</p>
-    </div>
-    <div>
-      <ul class="platforms" aria-label="{{integracoes}}"><li>Involves</li><li>Tradex</li><li>uMov.me</li><li>Trade Manager</li><li>Wetrade</li><li>{{sistemas_proprios}}</li></ul>
-      <p class="footnote"><span class="asterisk" aria-hidden="true">*</span>{{integracoes_sujeitas_a_disponibilidade_tecnica_e_autorizacao}}</p>
-    </div>
-  </div>
-</section>
+
 
 <section id="solucao" class="band ink">
   <div class="wrap">
@@ -83,10 +60,12 @@
   </div>
 </section>
 
-<section id="auditoria" class="band">
+
+
+<section class="band" id="pilares"><div class="wrap"><div class="section-head"><h2>{{pillars}}</h2></div><div class="pillar-grid"><article><span class="pillar-number">01</span><h3>{{p1}}</h3><p>{{p1d}}</p></article><article><span class="pillar-number">02</span><h3>{{p2}}</h3><p>{{p2d}}</p></article><article><span class="pillar-number">03</span><h3>{{p3}}</h3><p>{{p3d}}</p></article><article><span class="pillar-number">04</span><h3>{{p4}}</h3><p>{{p4d}}</p></article></div></div></section><section class="band mist"><div class="wrap method-grid"><div><h2>{{conectada_a_sua_operacao}} {{independente_da_sua_execucao}}</h2><p>{{uma_camada_de_auditoria_sobre_as_ferramentas}}</p></div><div class="layer-diagram"><div>{{industry}}</div><span aria-hidden="true">↑</span><div class="layer-brand">Retalyt<br><small>{{p1}} · {{p2}} · {{p3}} · {{p4}}</small></div><span aria-hidden="true">↑</span><div class="layer-sources"><div>{{agency}}</div><div>{{own}}</div><div>{{sistemas_proprios}}</div></div></div></div></section><section class="band"><div class="wrap method-grid"><div><p class="kicker">{{p3}}</p><h2>{{performance_title}}</h2><p>{{performance_desc}}</p></div><div class="executive-dashboard"><p class="footnote">{{dados_demonstrativos}}</p><h3>{{p4}}</h3><div class="executive-metric"><span>{{agency}} A</span><b style="color:#4C934C">94%</b><div class="executive-track"><i style="width:94%;background:#4C934C"></i></div></div><div class="executive-metric"><span>{{agency}} B</span><b style="color:#0D0D0D">87%</b><div class="executive-track"><i style="width:87%;background:#0D0D0D"></i></div></div><div class="executive-metric"><span>{{agency}} C</span><b style="color:#FF5C00">76%</b><div class="executive-track"><i style="width:76%;background:#FF5C00"></i></div></div><div class="executive-metric"><span>{{own}} </span><b style="color:#4C934C">91%</b><div class="executive-track"><i style="width:91%;background:#4C934C"></i></div></div></div></div></section><section id="auditoria" class="band">
   <div class="wrap">
     <div class="section-head">
-      <h2>{{o_seu_padrao_de_qualidade_em_cada}}</h2>
+      <p class="kicker">{{audit_title}}</p><h2>{{o_seu_padrao_de_qualidade_em_cada}}</h2>
     </div>
     <ul class="checklist">
       <li><span class="box-icon" aria-hidden="true"></span><div><h3>{{planogramas}}</h3><p>{{conformidade_com_os_padroes_de_exposicao}}</p></div></li>
@@ -96,10 +75,21 @@
       <li><span class="box-icon" aria-hidden="true"></span><div><h3>{{precos_e_campanhas}}</h3><p>{{condicoes_promocionais_visiveis_nas_evidencias}}</p></div></li>
       <li><span class="box-icon" aria-hidden="true"></span><div><h3>{{evidencias_de_execucao}}</h3><p>{{consistencia_dos_registros_e_atividades_reportadas}}</p></div></li>
     </ul>
-  </div>
-</section>
-
-<section class="band mist">
+  <figure class="audit">
+      <div class="audit-photo">
+        <img class="shelf-art" src="/assets/retail-audit-{{html_lang}}.webp" alt="{{audit_image_alt}}" width="{{audit_image_width}}" height="{{audit_image_height}}" fetchpriority="high" decoding="async">
+      </div>
+      <figcaption class="readout">
+        <div class="readout-head"><h2 class="readout-title">{{qualidade_da_execucao}}</h2><p class="footnote"><span class="asterisk" aria-hidden="true">*</span>{{dados_demonstrativos}}</p></div>
+        <dl class="readout-grid">
+          <div><dt>{{conformidade}}</dt><dd>{{87_4}}</dd></div>
+          <div><dt>{{pdvs_auditados}}</dt><dd>{{3_245}}</dd></div>
+          <div><dt>{{evidencias}}</dt><dd>{{24_580}}</dd></div>
+          <div><dt>{{desvios}}</dt><dd>{{3_097}}</dd></div>
+        </dl>
+      </figcaption>
+    </figure></div>
+</section><section class="band mist">
   <div class="wrap method-grid">
     <div>
       <p class="kicker">{{nossa_metodologia}}</p>
@@ -162,7 +152,18 @@
   </div>
 </section>
 
-<section id="contato" class="band teal">
+<section class="band integrations">
+  <div class="wrap integrations-grid">
+    <div>
+      <h2>{{conectada_a_sua_operacao}} {{independente_da_sua_execucao}}</h2>
+      <p>{{uma_camada_de_auditoria_sobre_as_ferramentas}}</p>
+    </div>
+    <div>
+      <ul class="platforms" aria-label="{{integracoes}}"><li>Involves</li><li>Tradex</li><li>uMov.me</li><li>Trade Manager</li><li>Wetrade</li><li>{{sistemas_proprios}}</li></ul>
+      <p class="footnote"><span class="asterisk" aria-hidden="true">*</span>{{integracoes_sujeitas_a_disponibilidade_tecnica_e_autorizacao}}</p>
+    </div>
+  </div>
+</section><section class="band"><div class="wrap"><h2>{{governance}}</h2><p class="governance-copy">{{governance_desc}}</p></div></section><section class="band mist" id="pilot"><div class="wrap"><p class="kicker">{{pilot}}</p><h2>{{pilot_title}}</h2><p class="governance-copy">{{pilot_desc}}</p><a class="btn" href="#contato">{{solicite_uma_demonstracao}}</a></div></section><section id="contato" class="band teal">
   <div class="wrap contact-grid">
     <div>
       <h2>{{nao_apenas_acompanhe_sua_execucao_comprove_sua}}</h2>
@@ -182,8 +183,8 @@
     </form>
   </div>
 </section>
-</main>
+<section class="band privacy-section" id="privacy"><div class="wrap"><h2>{{privacy}}</h2><p>{{privacy_desc}}</p></div></section></main>
 
-<footer class="site-footer"><div class="wrap footer-row"><img src="/logo.png?v=20261128-3" alt="Retalyt" width="400" height="150"><span>{{retail_execution_intelligence}}</span></div></footer>
+<footer class="site-footer"><div class="wrap footer-row"><img src="/logo.png?v=20261128-3" alt="Retalyt" width="400" height="150"><a href="#privacy">{{privacy}}</a><span>{{meta_title}}</span></div></footer>
 </body>
 </html>
