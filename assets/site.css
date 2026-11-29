@@ -461,3 +461,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .phone-list .ok{background:linear-gradient(145deg,#4C934C0A,#4C934C20)}
 .phone-list .warn{background:linear-gradient(145deg,#FF5C000A,#FF5C0020)}
 @media(max-width:620px){.readout{background:linear-gradient(145deg,#FEFEFF,#F3F0FC);border-radius:0}.audit-photo{border-radius:0}.box-icon::after{left:35%;top:23%;width:25%;height:43%}}
+
+/* Section gradients: brand base to darker shade */
+.site-header{background:linear-gradient(135deg,#290878,#190448)}
+.hero{background:linear-gradient(135deg,#5919E4,#35099A)}
+.hero::before{background:radial-gradient(ellipse at 75% 30%,#420CBC66,transparent 55%)}
+.ink{background:linear-gradient(135deg,#420CBC,#290878)}
+.teal{background:linear-gradient(135deg,#5919E4,#35099A)}
+.mist{background:linear-gradient(135deg,#F3F0FC,#E1D9F5)}
+@media(max-width:620px){.readout{background:linear-gradient(135deg,#F3F0FC,#E1D9F5)}}
