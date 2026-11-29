@@ -476,4 +476,4 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* Center checkmark optically at every viewport size */
 .box-icon{flex-shrink:0}
-.box-icon::after{left:50%;top:46%;width:26%;height:45%;box-sizing:border-box;transform:translate(-50%,-50%) rotate(45deg);transform-origin:center;border-width:0 2.5px 2.5px 0}
+.box-icon::after{left:50%;top:50%;width:26%;height:45%;box-sizing:border-box;transform:translate(-50%,-50%) rotate(45deg);transform-origin:center;border-width:0 2.5px 2.5px 0}
