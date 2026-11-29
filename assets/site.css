@@ -470,3 +470,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .teal{background:linear-gradient(135deg,#5919E4,#35099A)}
 .mist{background:linear-gradient(135deg,#F3F0FC,#E1D9F5)}
 @media(max-width:620px){.readout{background:linear-gradient(135deg,#F3F0FC,#E1D9F5)}}
+
+/* Localized hero artwork includes its own annotations. */
+.audit-photo > .shelf-art { display: block; width: 100%; height: auto; }

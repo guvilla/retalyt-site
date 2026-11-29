@@ -733,5 +733,26 @@
     "es": "Agendar demo",
     "fr": "Réserver une démo",
     "de": "Demo vereinbaren"
+  },
+  "audit_image_alt": {
+    "pt-BR": "Auditoria de execução: planograma não conforme, disponibilidade e materiais promocionais conformes, exposição requer atenção.",
+    "en": "Retail execution audit: non-compliant planogram, compliant availability and promotional materials, display needs attention.",
+    "es": "Auditoría de ejecución: planograma no conforme, disponibilidad y material promocional conformes, exhibición requiere atención.",
+    "fr": "Audit de l’exécution : planogramme non conforme, disponibilité et supports promotionnels conformes, présentation à surveiller.",
+    "de": "Audit der Umsetzung: Planogramm nicht konform, Verfügbarkeit und Werbematerialien konform, Handlungsbedarf bei der Warenpräsentation."
+  },
+  "audit_image_width": {
+    "pt-BR": "1536",
+    "en": "1403",
+    "es": "1402",
+    "fr": "1402",
+    "de": "1402"
+  },
+  "audit_image_height": {
+    "pt-BR": "1229",
+    "en": "1121",
+    "es": "1122",
+    "fr": "1122",
+    "de": "1122"
   }
 }
