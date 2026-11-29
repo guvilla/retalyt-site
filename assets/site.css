@@ -486,3 +486,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .band.privacy-section{padding-block:24px;border-top:1px solid var(--line)}
 .privacy-section h2{font-size:1rem;margin-bottom:8px}.privacy-section p{font-size:.9rem;color:var(--text-soft)}
 @media(max-width:620px){.section-head{margin-bottom:22px}.band.integrations{padding-block:28px}.band.privacy-section{padding-block:20px}}
+
+/* Center the visible checkmark path, not its rotated border box. */
+.box-icon::after{left:50%;top:50%;width:62%;height:62%;border:0;filter:none;transform:translate(-50%,-50%);background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12L9 17L20 7' fill='none' stroke='%23FEFEFF' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
