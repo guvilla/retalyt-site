@@ -21,7 +21,7 @@ languagePicker.addEventListener('change', () => {
   } catch {
     // The selected URL remains usable if storage is unavailable.
   }
-  location.assign(path + location.search + location.hash);
+  location.assign(path + location.search);
 });
 
 window.addEventListener('pageshow', () => {
