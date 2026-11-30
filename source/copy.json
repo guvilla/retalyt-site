@@ -420,11 +420,11 @@
     "de": "Rufen Sie verfügbare Ergebnisse ab und erkennen Sie Korrekturmöglichkeiten bei Besuchen."
   },
   "menos_tempo_procurando_problemas_mais_tempo_resolvendo": {
-    "pt-BR": "Menos tempo procurando problemas. Mais tempo resolvendo.",
-    "en": "Spend less time finding issues and more time fixing them.",
-    "es": "Dedica menos tiempo a encontrar problemas y más a resolverlos.",
-    "fr": "Moins de temps à chercher les problèmes, plus de temps pour les résoudre.",
-    "de": "Probleme schneller finden und gezielt beheben."
+    "pt-BR": "Menos tempo procurando problemas.",
+    "en": "Less time finding issues.",
+    "es": "Menos tiempo buscando problemas.",
+    "fr": "Moins de temps à chercher les problèmes.",
+    "de": "Weniger Zeit für die Problemsuche."
   },
   "visao_por_loja_historico_de_qualidade_desvios": {
     "pt-BR": "Visão por loja, histórico de qualidade, desvios e critérios de auditoria na palma da mão.",
@@ -992,5 +992,12 @@
     "es": "Análisis e insights",
     "fr": "Analyses et recommandations",
     "de": "Analysen und Erkenntnisse"
+  },
+  "menos_tempo_procurando_problemas_mais_tempo_resolvendo_line2": {
+    "pt-BR": "Mais tempo resolvendo.",
+    "en": "More time fixing them.",
+    "es": "Más tiempo resolviéndolos.",
+    "fr": "Plus de temps pour les résoudre.",
+    "de": "Mehr Zeit für die Lösung."
   }
 }
