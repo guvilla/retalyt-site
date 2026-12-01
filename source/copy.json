@@ -231,11 +231,11 @@
     "de": "Die Herausforderung"
   },
   "executar_nao_e_o_mesmo_que_executar": {
-    "pt-BR": "Sua operação gera dados. Quanto deles se transforma em inteligência?",
-    "en": "Your operations generate data. How much becomes actionable intelligence?",
-    "es": "Tu operación genera datos. ¿Cuántos se convierten en inteligencia?",
-    "fr": "Vos opérations génèrent des données. Combien deviennent exploitables ?",
-    "de": "Ihre Abläufe erzeugen Daten. Wie viel davon wird zu verwertbaren Erkenntnissen?"
+    "pt-BR": "Dados dispersos. Decisões no escuro.",
+    "en": "Scattered data. Decisions in the dark.",
+    "es": "Datos dispersos. Decisiones a ciegas.",
+    "fr": "Données dispersées. Décisions à l’aveugle.",
+    "de": "Verstreute Daten. Entscheidungen im Dunkeln."
   },
   "milhares_de_visitas_milhares_de_fotos_mas": {
     "pt-BR": "Diferentes agências, sistemas e equipes geram milhares de informações todos os dias.",
@@ -252,11 +252,11 @@
     "de": "Eine unabhängige Perspektive."
   },
   "identifique_desvios_valide_os_padroes_da_sua": {
-    "pt-BR": "Consolidar informações, avaliar sua confiabilidade e identificar oportunidades de melhoria são desafios fundamentais para a indústria.",
-    "en": "Consolidating information, assessing its reliability and identifying improvements are key challenges for manufacturers.",
-    "es": "Consolidar información, evaluar su fiabilidad e identificar mejoras son retos clave para los fabricantes.",
-    "fr": "Consolider les informations, évaluer leur fiabilité et identifier les améliorations sont des enjeux majeurs pour les industriels.",
-    "de": "Informationen zu bündeln, ihre Verlässlichkeit zu bewerten und Verbesserungen zu erkennen, sind zentrale Aufgaben für Hersteller."
+    "pt-BR": "Integre suas operações e saiba onde agir no PDV.",
+    "en": "Connect your operations and see where to act in store.",
+    "es": "Integra tus operaciones y descubre dónde actuar en el punto de venta.",
+    "fr": "Connectez vos opérations et identifiez où agir en magasin.",
+    "de": "Vernetzen Sie Ihre Abläufe und erkennen Sie, wo Handlungsbedarf in der Filiale besteht."
   },
   "o_seu_padrao_de_qualidade_em_cada": {
     "pt-BR": "O seu padrão de qualidade, em cada loja.",
