@@ -502,7 +502,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Portrait background with readable text overlay at every viewport. */
 .hero {
   background: linear-gradient(90deg, rgba(13, 4, 30, .82), rgba(13, 4, 30, .62) 32%, rgba(13, 4, 30, .08) 62%, transparent 78%),
-    url('/assets/hero-professional.webp') center 30% / cover no-repeat;
+    url('/assets/hero-professional.webp') center bottom / cover no-repeat;
 }
 .hero::before { content: none; }
 .hero-grid {
@@ -520,7 +520,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 620px) {
   .hero {
     background: linear-gradient(0deg, rgba(13, 4, 30, .92), rgba(13, 4, 30, .72) 32%, rgba(13, 4, 30, .12) 70%, rgba(13, 4, 30, .04)),
-      url('/assets/hero-professional.webp') 62% top / cover no-repeat;
+      url('/assets/hero-professional.webp') 62% bottom / cover no-repeat;
   }
   .hero-grid {
     min-height: 660px;
