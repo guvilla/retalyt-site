@@ -44,9 +44,25 @@ contactForm.addEventListener('input', (event) => {
   message.textContent = '';
 });
 
-contactForm.addEventListener('submit', (event) => {
+contactForm.addEventListener('submit', async (event) => {
   event.preventDefault();
-  message.textContent = contactForm.dataset.success;
+  const button = contactForm.querySelector('button');
+  button.disabled = true;
+  message.textContent = '';
+
+  try {
+    const response = await fetch(contactForm.action, {
+      method: 'POST',
+      body: new URLSearchParams(new FormData(contactForm)),
+    });
+    if (!response.ok || (await response.json()).sent !== true) throw new Error('Contact request failed');
+    contactForm.reset();
+    message.textContent = contactForm.dataset.success;
+  } catch {
+    message.textContent = contactForm.dataset.error;
+  } finally {
+    button.disabled = false;
+  }
 });
 
 const modelSwitch = document.querySelector('.model-switch');
