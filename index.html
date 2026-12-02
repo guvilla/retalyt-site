@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&display=swap">
   <link rel="preload" as="image" href="/assets/hero-promoter-purple-blue-v3.webp">
   <link rel="stylesheet" href="/assets/site.css?v=20261130-r25">
-  <script src="/assets/site.js?v=20261129-r4" defer></script>
+  <script src="/assets/site.js?v=20261202-r1" defer></script>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=2">
 </head>
 <body>
@@ -164,17 +164,15 @@
       <h2>Planeje sua migração</h2>
       <p>Converse sobre a transição da sua coleta em campo para a Retalyt.</p>
     </div>
-    <form class="form" method="post" id="contact-form" aria-labelledby="contact-title" data-required="Preencha este campo." data-email="Digite um endereço de e-mail válido." data-success="Formulário validado. Nesta demonstração, os dados não são enviados.">
+    <form class="form" action="/contact.php" method="post" id="contact-form" aria-labelledby="contact-title" data-required="Preencha este campo." data-email="Digite um endereço de e-mail válido." data-success="Pedido enviado." data-error="Não foi possível enviar o pedido. Tente novamente.">
       <h3 id="contact-title">Migrar minha coleta</h3>
-      <p>Prévia do formulário. Os dados preenchidos aqui não são enviados.</p>
-      <label><span>Nome</span><input autocomplete="name" required></label>
-      <label><span>Empresa</span><input autocomplete="organization" required></label>
-      <label><span>Cargo</span><input autocomplete="organization-title" required></label>
-      <label><span>E-mail corporativo</span><input type="email" autocomplete="email" required></label>
-      <label><span>Telefone</span><input type="tel" autocomplete="tel"></label>
-      <label><span>Plataforma de trade marketing</span><select><option></option><option>Involves</option><option>Tradex</option><option>uMov.me</option><option>Trade Manager</option><option>Wetrade</option><option>Outra</option></select></label>
-      <button type="submit" class="btn" disabled>Validar formulário</button>
-      <noscript>Ative o JavaScript para testar o formulário.</noscript>
+      <label><span>Nome</span><input name="name" autocomplete="name" required></label>
+      <label><span>Empresa</span><input name="company" autocomplete="organization" required></label>
+      <label><span>Cargo</span><input name="role" autocomplete="organization-title" required></label>
+      <label><span>E-mail corporativo</span><input name="email" type="email" autocomplete="email" required></label>
+      <label><span>Telefone</span><input name="phone" type="tel" autocomplete="tel"></label>
+      <label><span>Plataforma de trade marketing</span><select name="platform"><option></option><option>Involves</option><option>Tradex</option><option>uMov.me</option><option>Trade Manager</option><option>Wetrade</option><option>Outra</option></select></label>
+      <button type="submit" class="btn" disabled>Enviar pedido</button>
       <p id="msg" role="status" class="form-msg"></p>
     </form>
   </div>
