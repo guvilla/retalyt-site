@@ -2,26 +2,42 @@
 
 ## O que é
 
-A Retalyt é uma empresa de inteligência independente de trade marketing para indústrias que operam no varejo. Ela combina coleta em campo, integração de dados e auditoria da execução para que a indústria saiba o que aconteceu em cada ponto de venda, confie nas evidências e decida onde agir.
+A Retalyt é uma empresa independente de inteligência de trade marketing para indústrias que operam no varejo. Atua como uma camada de integração, governança e análise acima das operações e dos sistemas utilizados pelas agências de trade marketing e equipes próprias da indústria.
+
+Sua proposta é centralizar dados de diferentes fontes em um ambiente unificado, estruturado como um data lake, e transformar essas informações em dashboards, indicadores e análises que apoiem a gestão e a melhoria da execução no ponto de venda.
 
 ## Público-alvo
 
-O foco comercial são indústrias médias e grandes no Brasil, com equipes próprias de promotores, operações terceirizadas ou um modelo misto. O interlocutor principal é o gestor de trade marketing que precisa acompanhar a execução em diferentes redes varejistas, regiões e agências. As equipes de campo usam o app de coleta, e os gestores usam os resultados para acompanhar a execução e orientar correções.
+O foco comercial são indústrias médias e grandes no Brasil que possuem operações próprias, terceirizadas por uma ou mais agências de trade marketing, ou modelos mistos.
+
+O principal interlocutor é o gestor de trade marketing da indústria, que precisa de visibilidade consolidada e independente sobre a execução em diferentes redes varejistas, regiões, equipes e agências.
 
 ## Posicionamento
 
-A Retalyt dá à indústria autonomia sobre seus dados de trade marketing e sobre os critérios usados para avaliar a execução. Pode trabalhar com evidências provenientes dos sistemas que a indústria já usa, conforme autorização e disponibilidade técnica, ou coletá-las no próprio app. A execução em loja segue sob responsabilidade da equipe de campo da indústria ou da agência.
+A Retalyt é a camada independente de inteligência da indústria. Conecta dados provenientes de diferentes agências, plataformas e operações em um data lake centralizado, permitindo que a indústria tenha autonomia sobre suas informações, critérios de avaliação e indicadores de desempenho.
+
+A Retalyt não substitui as agências na execução em campo e não exige, como premissa de sua proposta de valor, a substituição dos sistemas operacionais já utilizados. A integração depende de acesso autorizado, disponibilidade dos dados e viabilidade técnica.
 
 ## Oferta inicial
 
-**Coleta e pesquisas em campo.** O app tem licença gratuita para a coleta. A equipe pode aplicar pesquisas e registrar evidências no PDV. Uma indústria que já usa Involves ou outra plataforma pode testar a Retalyt com uma equipe ou um grupo de lojas e decidir depois se amplia o uso.
+**Integração e centralização de dados.** O ITS integra, padroniza e disponibiliza informações provenientes de múltiplas agências, sistemas e operações, formando uma base consolidada para a indústria.
 
-**Auditoria de execução.** O serviço avalia evidências segundo critérios definidos com a indústria, como disponibilidade de produtos, conformidade de planograma, materiais promocionais e pontos extras. Os resultados indicam os desvios encontrados e apoiam a priorização de correções. A auditoria tem condições comerciais próprias.
+**Dashboards e analytics.** Painéis e indicadores permitem acompanhar resultados, comparar operações, identificar desvios, analisar tendências e apoiar decisões sobre prioridades e ações corretivas.
 
-**Integração e inteligência.** O ITS reúne e trata dados de diferentes fontes para dar à indústria uma visão consolidada. O MCE aplica os critérios de auditoria às evidências coletadas, com avaliação especializada e automação quando ela conservar a qualidade da análise e fizer sentido econômico.
+**Confiabilidade e auditoria da execução.** Quando contratada, a auditoria avalia dados e evidências da execução conforme critérios definidos com a indústria. O MCE apoia esse processo com avaliação especializada e automação quando houver viabilidade econômica e qualidade suficiente.
 
 ## Objetivos
 
-Dar à indústria uma visão consolidada da execução, elevar a confiabilidade das informações e reduzir o tempo entre identificar um desvio e direcionar sua correção.
+Dar à indústria visibilidade centralizada da execução de trade marketing, fortalecer a confiabilidade das informações e transformar dados operacionais em inteligência para decisões e melhoria contínua.
 
-No longo prazo, construir referências de desempenho que permitam comparar operações, respeitando a confidencialidade, as autorizações de uso de dados e a comparabilidade dos indicadores. A entrega inicial gera valor com os dados da própria indústria.
+## Visão de longo prazo
+
+Construir metodologias e referências de desempenho que permitam benchmarking entre agências, regiões, canais e operações e, futuramente, entre indústrias, respeitando confidencialidade, autorizações de uso e comparabilidade dos indicadores.
+
+O benchmarking complementa a entrega de valor, mas não é condição para atender os primeiros clientes.
+
+## Diretriz comercial atual
+
+A abordagem comercial inicial será validada com a proposta de inteligência independente, integração de dados, data lake, dashboards e analytics para indústrias médias e grandes.
+
+Neste estágio, a comunicação institucional e a oferta comercial principal não devem mencionar ou promover ferramenta própria de coleta em campo, migração de coleta ou gratuidade. Eventuais alternativas futuras permanecem hipóteses estratégicas, sujeitas a validação comercial, sem alterar o posicionamento central da Retalyt.
