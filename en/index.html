@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&display=swap">
   <link rel="preload" as="image" href="/assets/hero-promoter-purple-blue-v3.webp">
   <link rel="stylesheet" href="/assets/site.css?v=20261130-r25">
-  <script src="/assets/site.js?v=20261129-r4" defer></script>
+  <script src="/assets/site.js?v=20261202-r1" defer></script>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=2">
 </head>
 <body>
@@ -164,17 +164,15 @@
       <h2>Plan your switch</h2>
       <p>Discuss moving your field data collection to Retalyt.</p>
     </div>
-    <form class="form" method="post" id="contact-form" aria-labelledby="contact-title" data-required="Please fill in this field." data-email="Enter a valid email address." data-success="Form validated. This demo does not send your data.">
+    <form class="form" action="/contact.php" method="post" id="contact-form" aria-labelledby="contact-title" data-required="Please fill in this field." data-email="Enter a valid email address." data-success="Request sent." data-error="Could not send your request. Please try again.">
       <h3 id="contact-title">Move my field data collection</h3>
-      <p>Form preview. Information entered here is not sent.</p>
-      <label><span>Name</span><input autocomplete="name" required></label>
-      <label><span>Company</span><input autocomplete="organization" required></label>
-      <label><span>Job title</span><input autocomplete="organization-title" required></label>
-      <label><span>Work email</span><input type="email" autocomplete="email" required></label>
-      <label><span>Phone</span><input type="tel" autocomplete="tel"></label>
-      <label><span>Trade marketing platform</span><select><option></option><option>Involves</option><option>Tradex</option><option>uMov.me</option><option>Trade Manager</option><option>Wetrade</option><option>Other</option></select></label>
-      <button type="submit" class="btn" disabled>Validate form</button>
-      <noscript>Enable JavaScript to try the form.</noscript>
+      <label><span>Name</span><input name="name" autocomplete="name" required></label>
+      <label><span>Company</span><input name="company" autocomplete="organization" required></label>
+      <label><span>Job title</span><input name="role" autocomplete="organization-title" required></label>
+      <label><span>Work email</span><input name="email" type="email" autocomplete="email" required></label>
+      <label><span>Phone</span><input name="phone" type="tel" autocomplete="tel"></label>
+      <label><span>Trade marketing platform</span><select name="platform"><option></option><option>Involves</option><option>Tradex</option><option>uMov.me</option><option>Trade Manager</option><option>Wetrade</option><option>Other</option></select></label>
+      <button type="submit" class="btn" disabled>Send request</button>
       <p id="msg" role="status" class="form-msg"></p>
     </form>
   </div>
