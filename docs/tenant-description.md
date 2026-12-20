@@ -2,42 +2,32 @@
 
 ## O que é
 
-A Retalyt é uma empresa independente de inteligência de trade marketing para indústrias que operam no varejo. Atua como uma camada de integração, governança e análise acima das operações e dos sistemas utilizados pelas agências de trade marketing e equipes próprias da indústria.
-
-Sua proposta é centralizar dados de diferentes fontes em um ambiente unificado, estruturado como um data lake, e transformar essas informações em dashboards, indicadores e análises que apoiem a gestão e a melhoria da execução no ponto de venda.
+A Retalyt é uma suíte modular de tecnologia para trade marketing, voltada a indústrias e agências. Conecta a coleta de dados no ponto de venda, a gestão da execução, a integração e a governança de dados, a auditoria, o BI e a inteligência artificial.
 
 ## Público-alvo
 
-O foco comercial são indústrias médias e grandes no Brasil que possuem operações próprias, terceirizadas por uma ou mais agências de trade marketing, ou modelos mistos.
-
-O principal interlocutor é o gestor de trade marketing da indústria, que precisa de visibilidade consolidada e independente sobre a execução em diferentes redes varejistas, regiões, equipes e agências.
+Indústrias com operações próprias, terceirizadas ou mistas e agências que operam equipes de campo e entregam resultados de trade marketing aos seus clientes.
 
 ## Posicionamento
 
-A Retalyt é a camada independente de inteligência da indústria. Conecta dados provenientes de diferentes agências, plataformas e operações em um data lake centralizado, permitindo que a indústria tenha autonomia sobre suas informações, critérios de avaliação e indicadores de desempenho.
+Da execução no PDV à inteligência estratégica. A Retalyt permite combinar módulos conforme a necessidade de cada operação, tanto com coleta própria quanto com integração aos sistemas existentes. A execução em campo permanece sob responsabilidade das equipes da indústria ou da agência.
 
-A Retalyt não substitui as agências na execução em campo e não exige, como premissa de sua proposta de valor, a substituição dos sistemas operacionais já utilizados. A integração depende de acesso autorizado, disponibilidade dos dados e viabilidade técnica.
+## Portfólio da suíte
 
-## Oferta inicial
+- **Coleta em campo:** aplicativo para visitas, pesquisas, indicadores e evidências fotográficas.
+- **Gestão da execução:** acompanhamento de roteiros, visitas, atividades, produtividade, desvios e pendências.
+- **Integração de dados (ITS):** centralização e tratamento de dados autorizados provenientes de diferentes equipes, agências e sistemas.
+- **Auditoria de execução (MCE):** avaliação de evidências e critérios de qualidade com especialistas e IA quando tecnicamente e economicamente adequada.
+- **Dashboards e BI:** indicadores operacionais, produtividade, participação de gôndola, disponibilidade, qualidade, sell-in e sell-out quando fornecidos; benchmarking conforme comparabilidade.
+- **AI Insights:** análises proativas de desvios, tendências e oportunidades de melhoria.
+- **Assistente de IA:** exploração conversacional de indicadores e resultados.
 
-**Integração e centralização de dados.** O ITS integra, padroniza e disponibiliza informações provenientes de múltiplas agências, sistemas e operações, formando uma base consolidada para a indústria.
+## Governança e condições comerciais
 
-**Dashboards e analytics.** Painéis e indicadores permitem acompanhar resultados, comparar operações, identificar desvios, analisar tendências e apoiar decisões sobre prioridades e ações corretivas.
+A suíte é modular. O escopo, a disponibilidade, a implantação e as condições comerciais de cada módulo devem ser confirmados com o cliente. Não se presume gratuidade ou disponibilidade imediata de todos os recursos.
 
-**Confiabilidade e auditoria da execução.** Quando contratada, a auditoria avalia dados e evidências da execução conforme critérios definidos com a indústria. O MCE apoia esse processo com avaliação especializada e automação quando houver viabilidade econômica e qualidade suficiente.
-
-## Objetivos
-
-Dar à indústria visibilidade centralizada da execução de trade marketing, fortalecer a confiabilidade das informações e transformar dados operacionais em inteligência para decisões e melhoria contínua.
+A integração depende de acesso autorizado, disponibilidade de dados e viabilidade técnica. A confidencialidade, a rastreabilidade e os critérios de avaliação devem ser respeitados. A comparação entre clientes depende de autorização de uso e de indicadores comparáveis. Auditoria independente, quando contratada, exige segregação adequada e transparência quanto a eventuais conflitos de interesse.
 
 ## Visão de longo prazo
 
-Construir metodologias e referências de desempenho que permitam benchmarking entre agências, regiões, canais e operações e, futuramente, entre indústrias, respeitando confidencialidade, autorizações de uso e comparabilidade dos indicadores.
-
-O benchmarking complementa a entrega de valor, mas não é condição para atender os primeiros clientes.
-
-## Diretriz comercial atual
-
-A abordagem comercial inicial será validada com a proposta de inteligência independente, integração de dados, data lake, dashboards e analytics para indústrias médias e grandes.
-
-Neste estágio, a comunicação institucional e a oferta comercial principal não devem mencionar ou promover ferramenta própria de coleta em campo, migração de coleta ou gratuidade. Eventuais alternativas futuras permanecem hipóteses estratégicas, sujeitas a validação comercial, sem alterar o posicionamento central da Retalyt.
+Construir uma plataforma de referência em tecnologia e inteligência de trade marketing, conectando execução, qualidade e performance e ampliando a capacidade de análise e benchmarking.
